@@ -1,5 +1,5 @@
-# portfolio-v1
+# mys1erious.com
 
-### TODO:
-- [ ] sync with cv
-- [ ] add new skills(icons)
+My portfolio: a 3D workbench with my projects on it. `public/` is the built site; Vercel serves it as it is.
+
+The previous version (Next.js) is under the tag `old-site`.
